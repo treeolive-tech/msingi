@@ -6,14 +6,16 @@
   Provision an Ubuntu server over SSH from your own machine or from the GitHub Actions tab: pick a profile, run it, and only the modules you chose are set up.
 </p>
 
-<p align="center">
-  <a href="https://pypi.org/project/msingi/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/msingi?color=006600&label=pypi"></a>
-  <a href="https://www.python.org/"><img alt="Python 3.13+" src="https://img.shields.io/badge/python-3.13%2B-3776AB?logo=python&logoColor=white"></a>
-  <a href="https://docs.astral.sh/uv/"><img alt="Built with uv" src="https://img.shields.io/badge/built%20with-uv-DE5FE9"></a>
-  <img alt="Idempotent" src="https://img.shields.io/badge/modules-idempotent-006600">
-  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue">
-  <img alt="msingi means foundation in Swahili" src="https://img.shields.io/badge/msingi-Swahili%20for%20%22foundation%22-006600">
-</p>
+<div align="center">
+
+[![PyPI version](https://img.shields.io/pypi/v/msingi?color=006600&label=pypi)](https://pypi.org/project/msingi/)
+[![Python 3.13+](https://img.shields.io/badge/python-3.13%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Built with uv](https://img.shields.io/badge/built%20with-uv-DE5FE9)](https://docs.astral.sh/uv/)
+![Idempotent](https://img.shields.io/badge/modules-idempotent-006600)
+![MIT license](https://img.shields.io/badge/license-MIT-blue)
+![msingi means foundation in Swahili](https://img.shields.io/badge/msingi-Swahili%20for%20%22foundation%22-006600)
+
+</div>
 
 <p align="center">
   <a href="#install">Install</a> ·
@@ -303,7 +305,7 @@ src/msingi/
 
 ## License
 
-MIT © Treeolive Tech Ltd. Use it, change it, ship it; just keep the copyright notice.
+MIT © Kevin Wasike Wakhisi. Use it, change it, ship it; just keep the copyright notice.
 
 ---
 
