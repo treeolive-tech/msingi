@@ -303,7 +303,7 @@ src/msingi/
 
 ## License
 
-MIT © Treeolive Tech Ltd. Use it, change it, ship it; just keep the copyright notice.
+MIT © Kevin Wasike Wakhisi. Use it, change it, ship it; just keep the copyright notice.
 
 ---
 
